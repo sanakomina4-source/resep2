@@ -1,0 +1,69 @@
+/* src/components/RecipeCard.css */
+
+.resep-card-link {
+    text-decoration: none; 
+    color: inherit;
+}
+
+/* --- Kartu Resep dengan BORDER KUNING (Sesuai Gambar 2) --- */
+.resep-card {
+    background: white;
+    /* Border KUNING CERAH tebal 3px */
+    border: 3px solid #FFD700; 
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    color: #DB944B;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease-in-out;
+    height: 100%;
+}
+.resep-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.resep-card-img {
+    width: 100%;
+    /* Tinggi gambar lebih kecil, sesuai gambar */
+    height: 180px; 
+    object-fit: cover;
+    /* Border bawah juga 3px kuning */
+    border-bottom: 3px solid #FFD700; 
+}
+
+.resep-card-info {
+    padding: 15px;
+    text-align: left;
+    flex-grow: 1;
+}
+
+.resep-card-title {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+    color: #DB944B; 
+    font-weight: bold;
+}
+
+/* --- Style RATING --- */
+.rating-stars {
+    display: block;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: gold; 
+}
+
+.rating-value {
+    font-size: 0.9em;
+    color: #666; 
+    margin-left: 5px;
+    font-weight: normal;
+}
+
+.resep-card-category {
+    font-size: 0.9em;
+    color: #555; 
+    margin-top: 10px;
+}
